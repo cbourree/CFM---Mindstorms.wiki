@@ -6,7 +6,7 @@ Vous trouverez dans ce projet de quoi fabriquer votre bloc LEGO Mindstorm vous m
 
 Cliquez ici.
 
-## Bibliothèque de fonction (et sa documentation)
+## Bibliothèque de fonctions (et sa documentation)
 
 Cliquez ici
 
